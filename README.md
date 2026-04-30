@@ -31,6 +31,7 @@ x,w=gaussxw(N)
 Rx,Rw=gaussxwab(a,b,x,w)
 3.  Calcular el valor de la integral mediante la suma de los productos de la evaluación de la función (func) en el punto de muestreo reescalado y el peso reescalado. Esto se realiza de la siguiente manera:
 I=np.sum(func(Rx)*Rw)
+
 def gaussxw(N):
     
     """Calcula los puntos y pesos para la cuadratura de gauss.

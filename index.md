@@ -1,4 +1,4 @@
-#Problema a resolver:
+# Problema a resolver:
 En este caso, contamos con el problema de resolver la siguiente integral:
 
 $$\int_{0}^{\pi} \sin(x^2)\,dx$$
